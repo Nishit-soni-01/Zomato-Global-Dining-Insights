@@ -23,4 +23,5 @@ This project analyzes the global footprint of Zomato partner restaurants, extrac
 <img width="1160" height="647" alt="Screenshot 2026-06-11 222827" src="https://github.com/user-attachments/assets/98757994-e85e-4079-b824-d1f65b2e1b0b" />
 
 
+
 <img width="1162" height="739" alt="Screenshot 2026-06-11 222850" src="https://github.com/user-attachments/assets/932aeed6-e61f-45ba-8c3e-f42e0354d8a7" />
